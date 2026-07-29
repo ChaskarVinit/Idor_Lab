@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CorpHR Portal - Login</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="navbar">
+    <div class="brand">CorpHR Employee Portal</div>
+    <div></div>
+  </div>
+
+  <div class="container">
+    <h1>Sign In</h1>
+
+    {% if error %}
+      <div class="error">{{ error }}</div>
+    {% endif %}
+
+    <form method="POST" action="{{ url_for('login') }}">
+      <div class="form-group">
+        <label for="username">Username</label>
+        <input type="text" id="username" name="username" autocomplete="username" required>
+      </div>
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" autocomplete="current-password" required>
+      </div>
+      <button type="submit">Log In</button>
+    </form>
+
+    <div class="hint">
+      <strong>Demo account (new employees):</strong><br>
+      Username: <code>jdoe</code> &nbsp; Password: <code>pass123</code>
+    </div>
+  </div>
+
+  <footer>CorpHR Internal Systems &mdash; For authorized personnel only.</footer>
+</body>
+</html>

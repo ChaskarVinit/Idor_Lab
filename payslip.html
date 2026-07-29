@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Payslip #{{ payslip_id }}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="navbar">
+    <div class="brand">CorpHR Employee Portal</div>
+    <a href="{{ url_for('dashboard') }}">Back to Dashboard</a>
+  </div>
+
+  <div class="container">
+    <h1>Payslip #{{ payslip_id }}</h1>
+
+    <table class="payslip-table">
+      <tr>
+        <th>Employee Name</th>
+        <td>{{ data.name }}</td>
+      </tr>
+      <tr>
+        <th>Position</th>
+        <td>{{ data.position }}</td>
+      </tr>
+      <tr>
+        <th>Salary</th>
+        <td>{{ data.salary }}</td>
+      </tr>
+    </table>
+
+    {% if data.flag %}
+      <div class="flag-box">
+        {{ data.flag }}
+      </div>
+    {% endif %}
+  </div>
+
+  <footer>CorpHR Internal Systems &mdash; For authorized personnel only.</footer>
+</body>
+</html>

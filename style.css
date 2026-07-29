@@ -1,0 +1,165 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: #f2f4f7;
+  color: #1c2b3a;
+}
+
+.navbar {
+  background-color: #0b2545;
+  color: #ffffff;
+  padding: 16px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar .brand {
+  font-size: 1.3rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.navbar a {
+  color: #cfe0ff;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+.container {
+  max-width: 640px;
+  margin: 60px auto;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+  color: #0b2545;
+  margin-top: 0;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #c7d0da;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+button {
+  background-color: #0b2545;
+  color: #ffffff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #13366b;
+}
+
+.error {
+  background-color: #ffe2e2;
+  color: #a30000;
+  padding: 10px 14px;
+  border-radius: 4px;
+  margin-bottom: 18px;
+  font-size: 0.9rem;
+}
+
+.hint {
+  background-color: #eef4ff;
+  border-left: 4px solid #0b2545;
+  padding: 10px 14px;
+  font-size: 0.85rem;
+  margin-top: 20px;
+  color: #33475b;
+}
+
+table.payslip-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+table.payslip-table th,
+table.payslip-table td {
+  text-align: left;
+  padding: 12px 10px;
+  border-bottom: 1px solid #e3e8ef;
+}
+
+table.payslip-table th {
+  width: 40%;
+  color: #5a6b7b;
+  font-weight: 600;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+}
+
+.flag-box {
+  margin-top: 24px;
+  padding: 16px;
+  background-color: #eafff1;
+  border: 1px dashed #1f9d55;
+  border-radius: 6px;
+  font-family: 'Courier New', monospace;
+  color: #157a3d;
+  font-weight: 700;
+  word-break: break-all;
+}
+
+.dashboard-card {
+  padding: 20px;
+  border: 1px solid #e3e8ef;
+  border-radius: 6px;
+  margin-top: 20px;
+  background-color: #fafbfc;
+}
+
+.dashboard-card a.payslip-link {
+  display: inline-block;
+  margin-top: 12px;
+  background-color: #0b2545;
+  color: #fff;
+  padding: 10px 18px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.dashboard-card a.payslip-link:hover {
+  background-color: #13366b;
+}
+
+footer {
+  text-align: center;
+  font-size: 0.75rem;
+  color: #8a97a5;
+  margin-top: 40px;
+  padding-bottom: 30px;
+}

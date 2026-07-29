@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CorpHR Portal - Dashboard</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="navbar">
+    <div class="brand">CorpHR Employee Portal</div>
+    <a href="{{ url_for('logout') }}">Log out</a>
+  </div>
+
+  <div class="container">
+    <h1>Welcome, {{ user.username }}</h1>
+    <p>Role: {{ user.role }}</p>
+
+    <div class="dashboard-card">
+      <strong>My Documents</strong>
+      <p>Your latest payslip is ready to view.</p>
+      <a class="payslip-link" href="{{ url_for('view_payslip', payslip_id=user.payslip_id) }}">
+        View My Payslip
+      </a>
+    </div>
+  </div>
+
+  <footer>CorpHR Internal Systems &mdash; For authorized personnel only.</footer>
+</body>
+</html>

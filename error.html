@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Error - CorpHR Portal</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="navbar">
+    <div class="brand">CorpHR Employee Portal</div>
+    <a href="{{ url_for('dashboard') }}">Back to Dashboard</a>
+  </div>
+
+  <div class="container">
+    <h1>Oops!</h1>
+    <p>{{ message }}</p>
+  </div>
+
+  <footer>CorpHR Internal Systems &mdash; For authorized personnel only.</footer>
+</body>
+</html>
